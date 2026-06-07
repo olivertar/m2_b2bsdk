@@ -21,17 +21,17 @@
     "require": {
         "php": "^8.1",
         "magento/framework": ">=103",
-        "orangecat/module-company": "^0.0.1",
-        "orangecat/module-company-credit": "^0.0.1",
-        "orangecat/module-company-methods": "^0.0.1",
-        "orangecat/module-company-sales-rep": "^0.0.1",
-        "orangecat/module-prices": "^0.0.1",
-        "orangecat/module-prices-company": "^0.0.1",
-        "orangecat/module-prices-list": "^0.0.1",
-        "orangecat/module-product-lists": "^0.0.1",
-        "orangecat/module-purchase-order": "^0.0.1",
-        "orangecat/module-quickorder": "^0.0.1",
-        "orangecat/module-returns": "^0.0.1",
-        "orangecat/module-visibility": "^0.0.1"
+        "orangecat/module-company": "^0.0.2",
+        "orangecat/module-company-credit": "^0.0.2",
+        "orangecat/module-company-methods": "^0.0.2",
+        "orangecat/module-company-sales-rep": "^0.0.2",
+        "orangecat/module-prices": "^0.0.2",
+        "orangecat/module-prices-company": "^0.0.2",
+        "orangecat/module-prices-list": "^0.0.2",
+        "orangecat/module-product-lists": "^0.0.2",
+        "orangecat/module-purchase-order": "^0.0.2",
+        "orangecat/module-quickorder": "^0.0.2",
+        "orangecat/module-returns": "^0.0.2",
+        "orangecat/module-visibility": "^0.0.2"
     }
 }
