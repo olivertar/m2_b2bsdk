@@ -1,0 +1,37 @@
+{
+    "name": "orangecat/module-b2bsdk-installer",
+    "description": "B2b Magento 2 SDK Installer",
+    "type": "magento2-module",
+    "license": [
+        "OSL-3.0"
+    ],
+    "authors": [
+        {
+            "name": "Oliverio Gombert",
+            "email": "olivertar@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "keywords": [
+        "magento2",
+        "b2b",
+        "b2bsdkinstaller",
+        "orangecat"
+    ],
+    "require": {
+        "php": "^8.1",
+        "magento/framework": ">=103",
+        "orangecat/module-company": "^0.0.1",
+        "orangecat/module-company-credit": "^0.0.1",
+        "orangecat/module-company-methods": "^0.0.1",
+        "orangecat/module-company-sales-rep": "^0.0.1",
+        "orangecat/module-prices": "^0.0.1",
+        "orangecat/module-prices-company": "^0.0.1",
+        "orangecat/module-prices-list": "^0.0.1",
+        "orangecat/module-product-lists": "^0.0.1",
+        "orangecat/module-purchase-order": "^0.0.1",
+        "orangecat/module-quickorder": "^0.0.1",
+        "orangecat/module-returns": "^0.0.1",
+        "orangecat/module-visibility": "^0.0.1"
+    }
+}
