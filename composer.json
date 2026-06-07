@@ -1,7 +1,7 @@
 {
     "name": "orangecat/module-b2bsdk-installer",
     "description": "B2b Magento 2 SDK Installer",
-    "type": "magento2-module",
+    "type": "magento2-metapackage",
     "license": [
         "OSL-3.0"
     ],
