@@ -27,18 +27,18 @@
 
 | Package | Module | Description |
 |---|---|---|
-| `orangecat/module-company` | `Orangecat_Company` | Core B2B module — company entity, customer approval, registration |
-| `orangecat/module-company-credit` | `Orangecat_CompanyCredit` | Credit payment method per company |
-| `orangecat/module-company-methods` | `Orangecat_CompanyMethods` | Payment and shipping restrictions per company |
-| `orangecat/module-company-sales-rep` | `Orangecat_CompanySalesRep` | Assign admin users as sales representatives to companies |
-| `orangecat/module-prices` | `Orangecat_Prices` | Customer-specific product pricing |
-| `orangecat/module-prices-company` | `Orangecat_PricesCompany` | Link price lists to companies |
-| `orangecat/module-prices-list` | `Orangecat_PricesList` | Price list management |
-| `orangecat/module-product-lists` | `Orangecat_ProductLists` | Saved product lists / order templates for customers |
-| `orangecat/module-purchase-order` | `Orangecat_PurchaseOrder` | Purchase order approval workflow |
-| `orangecat/module-quickorder` | `Orangecat_QuickOrder` | Bulk add-to-cart by SKU |
-| `orangecat/module-returns` | `Orangecat_Returns` | RMA / return requests |
-| `orangecat/module-visibility` | `Orangecat_Visibility` | Content and product visibility rules per customer group |
+| `orangecat/module-company` | [`Orangecat_Company`](https://github.com/olivertar/m2_company) | Core B2B module — company entity, customer approval, registration |
+| `orangecat/module-company-credit` | [`Orangecat_CompanyCredit`](https://github.com/olivertar/m2_companycredit) | Credit payment method per company |
+| `orangecat/module-company-methods` | [`Orangecat_CompanyMethods`](https://github.com/olivertar/m2_companymethods) | Payment and shipping restrictions per company |
+| `orangecat/module-company-sales-rep` | [`Orangecat_CompanySalesRep`](https://github.com/olivertar/m2_companysalesrep) | Assign admin users as sales representatives to companies |
+| `orangecat/module-prices` | [`Orangecat_Prices`](https://github.com/olivertar/m2_prices) | Customer-specific product pricing |
+| `orangecat/module-prices-company` | [`Orangecat_PricesCompany`](https://github.com/olivertar/m2_pricescompany) | Link price lists to companies |
+| `orangecat/module-prices-list` | [`Orangecat_PricesList`](https://github.com/olivertar/m2_priceslist) | Price list management |
+| `orangecat/module-product-lists` | [`Orangecat_ProductLists`](https://github.com/olivertar/m2_productlists) | Saved product lists / order templates for customers |
+| `orangecat/module-purchase-order` | [`Orangecat_PurchaseOrder`](https://github.com/olivertar/m2_purchaseorder) | Purchase order approval workflow |
+| `orangecat/module-quickorder` | [`Orangecat_QuickOrder`](https://github.com/olivertar/m2_quickorder) | Bulk add-to-cart by SKU |
+| `orangecat/module-returns` | [`Orangecat_Returns`](https://github.com/olivertar/m2_returns) | RMA / return requests |
+| `orangecat/module-visibility` | [`Orangecat_Visibility`](https://github.com/olivertar/m2_visibility) | Content and product visibility rules per customer group |
 
 ---
 
@@ -88,8 +88,8 @@ bin/magento cache:flush
 ## Module Dependency Chain
 
 ```
-orangecat/core
-  └── Orangecat_Company
+orangecat/core → https://github.com/olivertar/m2_core
+  └── Orangecat_Company → https://github.com/olivertar/m2_company
         ├── Orangecat_Prices
         │     ├── Orangecat_PricesList
         │     └── Orangecat_PricesCompany
